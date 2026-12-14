@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artwork</title>
+    <link rel="stylesheet" href="Feed.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand-mark"></div>
+        <nav class="main-nav">
+            <a href="Feed.html" class="nav-link active">สำรวจ</a>
+            <a href="Commission.html" class="nav-link">คอมมิชชัน</a>
+        </nav>
+        <a href="Post.html" class="button button-primary top-post">⬆ โพสต์</a>
+    </header>
+
+    <main class="page gallery-page">
+        <div class="page-heading">
+            <h1>สำรวจ <span class="heading-compass">◇</span></h1>
+            <div class="segmented-control">
+                <button class="filter-button selected" onclick="showLatest()">ล่าสุด</button>
+                <button class="filter-button" onclick="showPopular()">ยอดนิยม</button>
+            </div>
+        </div>
+
+        <div class="art-grid">
+            <div class="art-card" onclick="openArtwork()">
+                <img class="artwork-thumb" src="https://digitalmore.co/wp-content/uploads/2025/02/Cartoon-Profile-Pictures-02.jpg" alt="Artwork 1">
+                <div class="art-card-copy">
+                    <div class="art-card-title">Crimson Story</div>
+                    <div class="art-card-meta">
+                        <span class="art-card-artist">Artist A</span>
+                        <span class="rating"><span>☆</span> 5.0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="art-card" onclick="openArtwork()">
+                <img class="artwork-thumb" src="https://digitalmore.co/wp-content/uploads/2025/02/Cartoon-Profile-Pictures-02.jpg" alt="Artwork 2">
+                <div class="art-card-copy">
+                    <div class="art-card-title">Dream Garden</div>
+                    <div class="art-card-meta">
+                        <span class="art-card-artist">Artist B</span>
+                        <span class="rating"><span>☆</span> 5.0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="art-card" onclick="openArtwork()">
+                <img class="artwork-thumb" src="https://digitalmore.co/wp-content/uploads/2025/02/Cartoon-Profile-Pictures-02.jpg" alt="Artwork 3">
+                <div class="art-card-copy">
+                    <div class="art-card-title">Summer</div>
+                    <div class="art-card-meta">
+                        <span class="art-card-artist">Artist C</span>
+                        <span class="rating"><span>☆</span> 5.0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="art-card" onclick="openArtwork()">
+                <img class="artwork-thumb" src="https://digitalmore.co/wp-content/uploads/2025/02/Cartoon-Profile-Pictures-02.jpg" alt="Artwork 4">
+                <div class="art-card-copy">
+                    <div class="art-card-title">Red Dream</div>
+                    <div class="art-card-meta">
+                        <span class="art-card-artist">Artist D</span>
+                        <span class="rating"><span>☆</span> 5.0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="art-card" onclick="openArtwork()">
+                <img class="artwork-thumb" src="https://digitalmore.co/wp-content/uploads/2025/02/Cartoon-Profile-Pictures-02.jpg" alt="Artwork 5">
+                <div class="art-card-copy">
+                    <div class="art-card-title">Blue World</div>
+                    <div class="art-card-meta">
+                        <span class="art-card-artist">Artist E</span>
+                        <span class="rating"><span>☆</span> 5.0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="art-card" onclick="openArtwork()">
+                <img class="artwork-thumb" src="https://digitalmore.co/wp-content/uploads/2025/02/Cartoon-Profile-Pictures-02.jpg" alt="Artwork 6">
+                <div class="art-card-copy">
+                    <div class="art-card-title">Fantasy</div>
+                    <div class="art-card-meta">
+                        <span class="art-card-artist">Artist F</span>
+                        <span class="rating"><span>☆</span> 5.0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function openArtwork(){window.location.href = "Artwork.html";}
+        function showLatest(){alert("แสดงผลงานล่าสุด");}
+        function showPopular(){alert("แสดงผลงานยอดนิยม");}
+    </script>
+</body>
+</html>

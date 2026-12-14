@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap');
+:root {
+    font-family:
+        "Prompt",
+        "Noto Sans Thai",
+        Tahoma,
+        sans-serif;
+    background: #1d1d1d;
+    color: #f5f3f4;
+    --surface: #252525;
+    --muted: #a5a2a3;
+    --line: #484646;
+    --accent: #f4a900;
+    --accent-hover: #ffc13c;
+}
+* {box-sizing: border-box;}
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: #1d1d1d;
+}
+button {font: inherit;color: inherit;}
+.topbar {
+    height: 56px;
+    padding: 0 20px;
+    border-bottom: 1px solid #333;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.brand-mark {
+    width: 25px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    color: #f7f5f4;
+    font-size: 25px;
+}
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.nav-link {
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    padding: 7px 9px;
+    color: #eee;
+    font-size: 12px;
+    text-decoration: none;
+}
+.nav-link:hover,
+.nav-link.active {
+    background: #383838;
+}
+.button {
+    border: 0;
+    cursor: pointer;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 500;
+}
+.button-primary {
+    background: var(--accent);
+    color: #211a0e;
+}
+.button-primary:hover {
+    background: var(--accent-hover);
+}
+.top-post {
+    margin-left: auto;
+    padding: 7px 11px;
+    text-decoration: none;
+}
+.page {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 31px 32px 48px;
+}
+.gallery-page {
+    padding-top: 28px;
+}
+.page-heading {
+    min-height: 45px;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.page-heading h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 500;
+}
+.heading-compass {
+    display: inline-block;
+    margin-left: 5px;
+    font-size: 24px;
+    font-weight: 300;
+}
+.segmented-control {
+    display: flex;
+    border: 1px solid #545252;
+    padding: 2px;
+    border-radius: 9px;
+}
+.filter-button {
+    border: 0;
+    background: transparent;
+    color: #ddd;
+    cursor: pointer;
+    font-size: 11px;
+    padding: 6px 9px;
+    border-radius: 6px;
+}
+.filter-button:hover,
+.filter-button.selected {background: #414141;}
+.art-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+    gap: 17px 22px;
+}
+.art-card {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 13px;
+    background: #292929;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition:
+        transform .18s ease,
+        border-color .18s ease;
+}
+.art-card:hover {transform: translateY(-3px);border-color: #555;}
+.artwork-thumb {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1.08;
+    object-fit: cover;
+    background: #333;
+}
+.art-card-copy {padding: 8px 9px 9px;}
+.art-card-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 13px;
+    font-weight: 500;
+}
+.art-card-meta {
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    color: #d3d0d1;
+    font-size: 11px;
+}
+.art-card-artist {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.rating {flex: none;font-size: 12px;}
+.rating span {color: #fff;font-size: 16px;}
+@media (max-width: 680px) {
+    .page {padding-right: 22px;padding-left: 22px;}
+    .art-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+        gap: 15px;
+    }
+}
+@media (max-width: 560px) {
+    .topbar {
+        padding: 0 13px;
+        gap: 10px;
+    }
+    .page {padding: 22px 14px 36px;}
+    .art-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+    .art-card {border-radius: 10px;}
+}
